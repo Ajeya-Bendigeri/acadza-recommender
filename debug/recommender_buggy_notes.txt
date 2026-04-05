@@ -1,0 +1,24 @@
+Bug 1: The Student Profile is Never Used
+
+In recommend() function
+    # relative to the cohort average, so recommendations target gaps
+    cohort_baseline = student_matrix.mean(axis=0)
+    student_profile = student_matrix[student_idx] - cohort_baseline
+
+    # Normalize the adjusted profile to unit length
+    profile_norm = np.linalg.norm(cohort_baseline)
+    student_profile = cohort_baseline / (profile_norm + 1e-10)
+    
+    
+What's wrong: The code computes a smart "gap profile" (student − average) to find where this specific student is weak. 
+But then the next line overwrites student_profile with just the cohort average divided by its norm — which is the same for every single student.
+o all three students (Arjun, Priya, Rahul) get the exact same recommendations, completely ignoring their individual weakness profiles.
+
+
+
+Bug 2: Wrong Vector Normed
+
+profile_norm = np.linalg.norm(cohort_baseline)
+
+WHat's wrong: Norming the average, not the profile 
+The norm used for normalization must match the vector being normalized.

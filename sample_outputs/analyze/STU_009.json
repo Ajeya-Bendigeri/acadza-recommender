@@ -1,0 +1,23 @@
+{
+    "avg_score": 41.0,
+    "avg_time_per_question": 2.287671232876712,
+    "accuracy": 0.9733333333333334,
+    "subject_breakdown": {
+        "Physics": {
+            "marks": 125.0,
+            "attempts": 73
+        },
+        "Mathematics": {
+            "marks": 86.0,
+            "attempts": 49
+        },
+        "Chemistry": {
+            "marks": 35.0,
+            "attempts": 24
+        }
+    },
+    "weak_subjects": [
+        "Chemistry",
+        "Mathematics"
+    ]
+}

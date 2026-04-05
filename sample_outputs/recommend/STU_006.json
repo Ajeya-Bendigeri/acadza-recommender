@@ -1,0 +1,106 @@
+{
+    "analysis": {
+        "avg_score": 49.142857142857146,
+        "avg_time_per_question": 2.2758620689655173,
+        "accuracy": 0.8285714285714286,
+        "subject_breakdown": {
+            "Physics": {
+                "marks": 321.0,
+                "attempts": 98
+            },
+            "Chemistry": {
+                "marks": 23.0,
+                "attempts": 47
+            }
+        },
+        "weak_subjects": [
+            "Chemistry",
+            "Physics"
+        ]
+    },
+    "plan": [
+        {
+            "step": 1,
+            "dost": "practiceAssignment",
+            "subject": "Chemistry",
+            "chapters": [
+                "Kinematics",
+                "Organic Chemistry"
+            ],
+            "questions": [],
+            "reason": "Weak in Chemistry",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        },
+        {
+            "step": 2,
+            "dost": "practiceAssignment",
+            "subject": "Physics",
+            "chapters": [
+                "Kinematics",
+                "Organic Chemistry"
+            ],
+            "questions": [
+                {
+                    "id": "2b73a41ba5ef542e196161a9",
+                    "type": "integerQuestion",
+                    "subject": "Physics",
+                    "topic": "kinematics",
+                    "difficulty": 1,
+                    "question": "A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___",
+                    "answer": "20",
+                    "solution": "E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ"
+                },
+                {
+                    "id": "96daeee6f529a279764017f2",
+                    "type": "scq",
+                    "subject": "Physics",
+                    "topic": "kinematics",
+                    "difficulty": 1,
+                    "question": "Young's double slit experiment: if slit separation is halved, fringe width:(A) Doubles(B) Halves(C) Remains same(D) Quadruples",
+                    "answer": "A",
+                    "solution": "\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles."
+                }
+            ],
+            "reason": "Weak in Physics",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "analysis": {
+        "avg_score": 65.33333333333333,
+        "avg_time_per_question": 1.6428571428571428,
+        "accuracy": 0.7777777777777778,
+        "subject_breakdown": {
+            "Physics": {
+                "marks": 188.0,
+                "attempts": 71
+            },
+            "Mathematics": {
+                "marks": 140.0,
+                "attempts": 47
+            },
+            "Chemistry": {
+                "marks": 64.0,
+                "attempts": 22
+            }
+        },
+        "weak_subjects": [
+            "Chemistry",
+            "Mathematics"
+        ]
+    },
+    "plan": [
+        {
+            "step": 1,
+            "dost": "practiceAssignment",
+            "subject": "Chemistry",
+            "chapters": [
+                "Probability",
+                "Coordinate Geometry"
+            ],
+            "questions": [],
+            "reason": "Weak in Chemistry",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        },
+        {
+            "step": 2,
+            "dost": "practiceAssignment",
+            "subject": "Mathematics",
+            "chapters": [
+                "Probability",
+                "Coordinate Geometry"
+            ],
+            "questions": [
+                {
+                    "id": "c0190490976a08431eb448b7",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "probability",
+                    "difficulty": 1,
+                    "question": "The distance between points (1,2) and (4,6) is:(A) 5(B) 7(C) 25(D) \u221a7",
+                    "answer": "A",
+                    "solution": "d = \u221a((4-1)\u00b2 + (6-2)\u00b2) = \u221a(9+16) = \u221a25 = 5"
+                },
+                {
+                    "id": "2e3e9ef7748bc5aaef02f3bf",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "probability",
+                    "difficulty": 2,
+                    "question": "The vertex of parabola y = x\u00b2 - 4x + 3 is at:(A) (2, -1)(B) (2, 1)(C) (-2, -1)(D) (4, 3)",
+                    "answer": "A",
+                    "solution": "y = (x-2)\u00b2 - 1. Vertex at (2, -1)."
+                },
+                {
+                    "id": "f78db11fb3f248e227f291a0",
+                    "type": "integerQuestion",
+                    "subject": "Mathematics",
+                    "topic": "probability",
+                    "difficulty": 2,
+                    "question": "The sum of first 10 natural numbers is ___",
+                    "answer": "55",
+                    "solution": "n(n+1)/2 = 10\u00d711/2 = 55"
+                }
+            ],
+            "reason": "Weak in Mathematics",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        }
+    ]
+}

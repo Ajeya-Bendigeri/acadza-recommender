@@ -1,0 +1,150 @@
+{
+    "analysis": {
+        "avg_score": 41.0,
+        "avg_time_per_question": 2.287671232876712,
+        "accuracy": 0.9733333333333334,
+        "subject_breakdown": {
+            "Physics": {
+                "marks": 125.0,
+                "attempts": 73
+            },
+            "Mathematics": {
+                "marks": 86.0,
+                "attempts": 49
+            },
+            "Chemistry": {
+                "marks": 35.0,
+                "attempts": 24
+            }
+        },
+        "weak_subjects": [
+            "Chemistry",
+            "Mathematics"
+        ]
+    },
+    "plan": [
+        {
+            "step": 1,
+            "dost": "practiceAssignment",
+            "subject": "Chemistry",
+            "chapters": [
+                "Calculus",
+                "Probability"
+            ],
+            "questions": [],
+            "reason": "Weak in Chemistry",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        },
+        {
+            "step": 2,
+            "dost": "practiceAssignment",
+            "subject": "Mathematics",
+            "chapters": [
+                "Calculus",
+                "Probability"
+            ],
+            "questions": [
+                {
+                    "id": "c0190490976a08431eb448b7",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "probability",
+                    "difficulty": 1,
+                    "question": "The distance between points (1,2) and (4,6) is:(A) 5(B) 7(C) 25(D) \u221a7",
+                    "answer": "A",
+                    "solution": "d = \u221a((4-1)\u00b2 + (6-2)\u00b2) = \u221a(9+16) = \u221a25 = 5"
+                },
+                {
+                    "id": "5cc15a45451d99e95346080e",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "calculus",
+                    "difficulty": 2,
+                    "question": "The general solution of dy/dx = y is:(A) y = e\u02e3 + C(B) y = Ce\u02e3(C) y = x + C(D) y = Ce\u207b\u02e3",
+                    "answer": "B",
+                    "solution": "dy/y = dx. ln|y| = x + c. y = Ce\u02e3"
+                },
+                {
+                    "id": "f78db11fb3f248e227f291a0",
+                    "type": "integerQuestion",
+                    "subject": "Mathematics",
+                    "topic": "probability",
+                    "difficulty": 2,
+                    "question": "The sum of first 10 natural numbers is ___",
+                    "answer": "55",
+                    "solution": "n(n+1)/2 = 10\u00d711/2 = 55"
+                },
+                {
+                    "id": "e139096a6698ae384583036b",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "calculus",
+                    "difficulty": 2,
+                    "question": "The period of sin(2x) is:(A) \u03c0(B) 2\u03c0(C) \u03c0/2(D) 4\u03c0",
+                    "answer": "A",
+                    "solution": "Period = 2\u03c0/2 = \u03c0"
+                },
+                {
+                    "id": "2e3e9ef7748bc5aaef02f3bf",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "probability",
+                    "difficulty": 2,
+                    "question": "The vertex of parabola y = x\u00b2 - 4x + 3 is at:(A) (2, -1)(B) (2, 1)(C) (-2, -1)(D) (4, 3)",
+                    "answer": "A",
+                    "solution": "y = (x-2)\u00b2 - 1. Vertex at (2, -1)."
+                },
+                {
+                    "id": "8da85281cca1885e2f6c5f34",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "calculus",
+                    "difficulty": 2,
+                    "question": "Find: The sum of roots of x\u00b2 - 5x + 6 = 0 is:(A) 5(B) 6(C) -5(D) -6",
+                    "answer": "A",
+                    "solution": "By Vieta's: sum of roots = -(-5)/1 = 5"
+                }
+            ],
+            "reason": "Weak in Mathematics",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        }
+    ]
+}

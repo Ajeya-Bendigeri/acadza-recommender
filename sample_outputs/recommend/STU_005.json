@@ -1,0 +1,120 @@
+{
+    "analysis": {
+        "avg_score": 30.0,
+        "avg_time_per_question": 2.3333333333333335,
+        "accuracy": 0.78,
+        "subject_breakdown": {
+            "Physics": {
+                "marks": 103.0,
+                "attempts": 59
+            },
+            "Mathematics": {
+                "marks": 62.0,
+                "attempts": 35
+            },
+            "Chemistry": {
+                "marks": 15.0,
+                "attempts": 23
+            }
+        },
+        "weak_subjects": [
+            "Chemistry",
+            "Mathematics"
+        ]
+    },
+    "plan": [
+        {
+            "step": 1,
+            "dost": "practiceAssignment",
+            "subject": "Chemistry",
+            "chapters": [
+                "Algebra",
+                "Calculus"
+            ],
+            "questions": [],
+            "reason": "Weak in Chemistry",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        },
+        {
+            "step": 2,
+            "dost": "practiceAssignment",
+            "subject": "Mathematics",
+            "chapters": [
+                "Algebra",
+                "Calculus"
+            ],
+            "questions": [
+                {
+                    "id": "8da85281cca1885e2f6c5f34",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "calculus",
+                    "difficulty": 2,
+                    "question": "Find: The sum of roots of x\u00b2 - 5x + 6 = 0 is:(A) 5(B) 6(C) -5(D) -6",
+                    "answer": "A",
+                    "solution": "By Vieta's: sum of roots = -(-5)/1 = 5"
+                },
+                {
+                    "id": "e139096a6698ae384583036b",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "calculus",
+                    "difficulty": 2,
+                    "question": "The period of sin(2x) is:(A) \u03c0(B) 2\u03c0(C) \u03c0/2(D) 4\u03c0",
+                    "answer": "A",
+                    "solution": "Period = 2\u03c0/2 = \u03c0"
+                },
+                {
+                    "id": "5cc15a45451d99e95346080e",
+                    "type": "scq",
+                    "subject": "Mathematics",
+                    "topic": "calculus",
+                    "difficulty": 2,
+                    "question": "The general solution of dy/dx = y is:(A) y = e\u02e3 + C(B) y = Ce\u02e3(C) y = x + C(D) y = Ce\u207b\u02e3",
+                    "answer": "B",
+                    "solution": "dy/y = dx. ln|y| = x + c. y = Ce\u02e3"
+                }
+            ],
+            "reason": "Weak in Mathematics",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        }
+    ]
+}

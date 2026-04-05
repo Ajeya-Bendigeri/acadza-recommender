@@ -1,0 +1,116 @@
+{
+    "analysis": {
+        "avg_score": 35.5,
+        "avg_time_per_question": 2.4552845528455283,
+        "accuracy": 0.76875,
+        "subject_breakdown": {
+            "Physics": {
+                "marks": 164.0,
+                "attempts": 94
+            },
+            "Chemistry": {
+                "marks": 49.0,
+                "attempts": 29
+            }
+        },
+        "weak_subjects": [
+            "Chemistry",
+            "Physics"
+        ]
+    },
+    "plan": [
+        {
+            "step": 1,
+            "dost": "practiceAssignment",
+            "subject": "Chemistry",
+            "chapters": [
+                "Thermodynamics",
+                "Kinematics"
+            ],
+            "questions": [],
+            "reason": "Weak in Chemistry",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        },
+        {
+            "step": 2,
+            "dost": "practiceAssignment",
+            "subject": "Physics",
+            "chapters": [
+                "Thermodynamics",
+                "Kinematics"
+            ],
+            "questions": [
+                {
+                    "id": "2b73a41ba5ef542e196161a9",
+                    "type": "integerQuestion",
+                    "subject": "Physics",
+                    "topic": "kinematics",
+                    "difficulty": 1,
+                    "question": "A capacitor of 4\u03bcF is charged to 100V. Energy stored in mJ is ___",
+                    "answer": "20",
+                    "solution": "E = \u00bdCV\u00b2 = \u00bd\u00d74\u00d710\u207b\u2076\u00d710000 = 0.02 J = 20 mJ"
+                },
+                {
+                    "id": "96daeee6f529a279764017f2",
+                    "type": "scq",
+                    "subject": "Physics",
+                    "topic": "kinematics",
+                    "difficulty": 1,
+                    "question": "Young's double slit experiment: if slit separation is halved, fringe width:(A) Doubles(B) Halves(C) Remains same(D) Quadruples",
+                    "answer": "A",
+                    "solution": "\u03b2 = \u03bbD/d. If d \u2192 d/2, \u03b2 \u2192 2\u03b2. Fringe width doubles."
+                },
+                {
+                    "id": "df3dbe4d58fed8a728e7eca0",
+                    "type": "scq",
+                    "subject": "Physics",
+                    "topic": "thermodynamics",
+                    "difficulty": 2,
+                    "question": "A satellite orbits Earth at height h. If h = R, the orbital velocity is:(A) \u221a(gR/2)(B) \u221a(gR)(C) \u221a(2gR)(D) \u221a(gR/4)",
+                    "answer": "A",
+                    "solution": "v = \u221a(GM/(R+h)) = \u221a(gR\u00b2/2R) = \u221a(gR/2)"
+                }
+            ],
+            "reason": "Weak in Physics",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,89 @@
+{
+    "analysis": {
+        "avg_score": 48.333333333333336,
+        "avg_time_per_question": 2.3135593220338984,
+        "accuracy": 0.6555555555555556,
+        "subject_breakdown": {
+            "Physics": {
+                "marks": 142.0,
+                "attempts": 58
+            },
+            "Mathematics": {
+                "marks": 89.0,
+                "attempts": 38
+            },
+            "Chemistry": {
+                "marks": 59.0,
+                "attempts": 22
+            }
+        },
+        "weak_subjects": [
+            "Chemistry",
+            "Mathematics"
+        ]
+    },
+    "plan": [
+        {
+            "step": 1,
+            "dost": "practiceAssignment",
+            "subject": "Chemistry",
+            "chapters": [
+                "Coordinate Geometry",
+                "Algebra"
+            ],
+            "questions": [],
+            "reason": "Weak in Chemistry",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        },
+        {
+            "step": 2,
+            "dost": "practiceAssignment",
+            "subject": "Mathematics",
+            "chapters": [
+                "Coordinate Geometry",
+                "Algebra"
+            ],
+            "questions": [],
+            "reason": "Weak in Mathematics",
+            "message": "Focus on these chapters to improve your understanding",
+            "parameters": {
+                "difficulty": {
+                    "type": "string",
+                    "options": [
+                        "easy",
+                        "medium",
+                        "hard"
+                    ],
+                    "default": "easy"
+                },
+                "type_split": {
+                    "type": "object",
+                    "default": {
+                        "scq": 20,
+                        "mcq": 10,
+                        "integer": 5
+                    }
+                }
+            }
+        }
+    ]
+}
