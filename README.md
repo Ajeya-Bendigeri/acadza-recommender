@@ -98,19 +98,17 @@ ________________________________________________________________________________
 
     1. Analyze a student
     Method: POST URL: http://127.0.0.1:8000/analyze/STU_001
-    Response:
 
     2. Get personalized recommendations
     Method: POST URL: http://127.0.0.1:8000/recommend/STU_001
-    Response:
 
     3. Get a Question by ID
     Method: GET URL: http://127.0.0.1:8000/question/df3dbe4d58fed8a728e7eca0
-    Response: 
 
     4. Get Leaderboard
     Method: GET URL: http://127.0.0.1:8000/leaderboard
-    Response: 
+
+    Swagger API: https://drive.google.com/file/d/1kxYp_21Hby1nitz4Bgfpn6-Bj620wFRm/view?usp=sharing
         
 ___________________________________________________________________________________________
 
